@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:mobileprogramming_pertemuan10/auth/auth_page.dart';
+import 'package:MobileProgramming10/auth/auth_page.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
