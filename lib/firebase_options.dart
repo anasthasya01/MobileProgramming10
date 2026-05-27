@@ -47,9 +47,9 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyCKAesf0LkQG8E43hpD7j-6srPqCGrXgvA',
     appId: '1:168471617872:web:b5ddbd8860098f8b864c55',
     messagingSenderId: '168471617872',
-    projectId: 'mulil26-mobileprogramming-p10',
-    authDomain: 'mulil26-mobileprogramming-p10.firebaseapp.com',
-    storageBucket: 'mulil26-mobileprogramming-p10.firebasestorage.app',
+    projectId: 'anasthasya01-MobileProgramming10',
+    authDomain: 'anasthasya01-MobileProgramming10.firebaseapp.com',
+    storageBucket: 'anasthasya01-MobileProgramming10.firebasestorage.app',
     measurementId: 'G-VEYSW6M1JM',
   );
 
@@ -57,25 +57,25 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyA7wobq-TgPu1phR_EZNb1bmieiZFVwmEo',
     appId: '1:168471617872:android:c62551f4d9a51ecc864c55',
     messagingSenderId: '168471617872',
-    projectId: 'mulil26-mobileprogramming-p10',
-    storageBucket: 'mulil26-mobileprogramming-p10.firebasestorage.app',
+    projectId: 'anasthasya01-MobileProgramming10',
+    storageBucket: 'anasthasya01-MobileProgramming10.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyBsUDd8DVlNL3owoU6_eFFUH37If7VJ9tY',
     appId: '1:168471617872:ios:77a22f4ad696011d864c55',
     messagingSenderId: '168471617872',
-    projectId: 'mulil26-mobileprogramming-p10',
-    storageBucket: 'mulil26-mobileprogramming-p10.firebasestorage.app',
-    iosBundleId: 'com.example.mobileprogrammingPertemuan10',
+    projectId: 'anasthasya01-MobileProgramming10',
+    storageBucket: 'anasthasya01-MobileProgramming10.firebasestorage.app',
+    iosBundleId: 'com.example.MobileProgramming10',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyBsUDd8DVlNL3owoU6_eFFUH37If7VJ9tY',
     appId: '1:168471617872:ios:77a22f4ad696011d864c55',
     messagingSenderId: '168471617872',
-    projectId: 'mulil26-mobileprogramming-p10',
-    storageBucket: 'mulil26-mobileprogramming-p10.firebasestorage.app',
-    iosBundleId: 'com.example.mobileprogrammingPertemuan10',
+    projectId: 'anasthasya01-MobileProgramming10',
+    storageBucket: 'anasthasya01-MobileProgramming10.firebasestorage.app',
+    iosBundleId: 'com.example.MobileProgramming10',
   );
 }

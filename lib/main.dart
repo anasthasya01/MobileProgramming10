@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
-import 'package:mobileprogramming_pertemuan10/auth/auth_page.dart';
-import 'package:mobileprogramming_pertemuan10/firebase_options.dart';
+import 'package:MobileProgramming10/auth/auth_page.dart';
+import 'package:MobileProgramming10/firebase_options.dart';
 import 'package:intl/date_symbol_data_file.dart';
 
 void main() async {

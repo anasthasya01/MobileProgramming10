@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:mobileprogramming_pertemuan10/auth/login_page.dart';
-import 'package:mobileprogramming_pertemuan10/auth/register_page.dart';
+import 'package:MobileProgramming10/auth/login_page.dart';
+import 'package:MobileProgramming10/auth/register_page.dart';
 
 class AuthPage extends StatefulWidget {
   const AuthPage({super.key});
